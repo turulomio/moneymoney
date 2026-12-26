@@ -9,6 +9,7 @@
   - `BtnLogIn` / `BtnLogOut`: Decoupled `<script setup>` components emitting `@logged-in` and `@logged-out`.
   - `Alerts.vue`: Centralized alert banners and independent time synchronization (`check_time_diff()`).
   - `DisplayValues.vue`: Compact key-value summaries with scoped styling. Companion alerts should match its centered 50% width (`class="mx-auto mb-2" style="width: 50%;"`).
+  - `Settings.vue`: `<script setup>` user profile configuration (`/profile/`), including `investing_com_curl` for Investing.com portfolio cURL auto-updates.
 - **Math Utilities:** Use `lodash-es` (`round`, etc.) rather than `vuetify_rules` for rounding operations.
 
 ## Coding & Formatting Rules

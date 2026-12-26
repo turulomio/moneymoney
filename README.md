@@ -18,7 +18,7 @@ Both parts work together using a unified REST API layer where the frontend autom
   - Handle credit card operations, deferred/debit cards, and payment refunds.
   - Track transaction refunds and concept migrations.
 - **Advanced Investment Tracking:**
-  - Monitor stock, fund, and ETF portfolios with live or manual quote updates.
+  - Monitor stock, fund, and ETF portfolios with live (Investing.com cURL auto-update) or manual quote updates.
   - Register purchase, sale, and reinvestment operations.
   - Track stock splits, dividends, taxes, and dividend estimations (DPS).
   - Modify selling prices and analyze merged views of different portfolios.
@@ -91,4 +91,4 @@ npm run dev
   npm run translate
   ```
 - **Developer Notes & Fixed Issues:**
-  See [AGENTS.md](file:///home/keko/Proyectos/moneymoney/AGENTS.md) for local dev guidelines, routing issues, and configuration notes.
+  See [AGENTS.md](AGENTS.md) for local dev guidelines, routing issues, and configuration notes.
